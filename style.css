@@ -1,0 +1,282 @@
+:root {
+    --dark-bg: #151221;
+    --card-bg: #201A30;
+    --nav-bg: #110E1B;
+    --lilac: #C8A2E8;
+    --green: #6BA884;
+    --white-text: #F5F2F8;
+    --grey-text: #B9B0C7;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: var(--dark-bg);
+    color: var(--white-text);
+    font-family: Georgia, serif;
+    line-height: 1.6;
+}
+
+.top-bar {
+    background-color: var(--nav-bg);
+    padding: 16px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--lilac);
+    gap: 20px;
+
+}
+
+.logo span{
+    color: var(--lilac);
+    font-size: 22px;
+    font-weight: bold;
+text-decoration: none;
+}
+
+.menu a { 
+color: var(--grey-text);
+text-decoration:none;
+margin-left: 20px;
+font-size: 15px;
+}
+
+.menu a:hover,
+.menu a:current {
+    color: var(--lilac);
+}
+
+.banner{
+    background: linear-gradient(to bottom, rgba(21, 18, 33, 0.72), rgba(21, 18, 33, 0.92)), url('banner-bg.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 85px 20px;
+    text-align: center;
+    border-bottom: 1px solid #2F2645;
+}
+
+.small-title{
+    color: var(--green);
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.banner h1{
+    color: var(--lilac);
+    font-size: 46px;
+    margin-bottom: 12px;
+}
+
+.banner-text{
+    color: var(--grey-text);
+   max-width: 550px;
+   margin: 0 auto 25px auto;
+}
+
+.btn{
+    display: inline-block;
+ font-weight: bold;
+    padding: 10px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    margin: 4px;
+}
+
+.lilac-btn{
+    background-color: var(--lilac);
+    color: #151221;
+}
+
+.green-btn{
+    background-color: transparent;
+    color: var(--green);
+    border: 1px solid var(--green);
+}
+
+.btn:hover{
+    opacity: 0.88;
+}
+
+.main-area{
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.main-area h2{
+    color: var(--lilac);
+    font-size: 30px;
+}
+
+.sub-text{
+    color: var(--grey-text);
+    margin-bottom:35px;
+}
+
+.grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px; 
+}
+
+.card{
+    background-color: var(--card-bg);
+    border: 1px solid #352B4D;
+    padding: 16px 16px 24px 16px;
+    border-radius: 14px;
+   display: flex;
+   flex-direction: column;
+    transition: transform 0.2s;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+    border-color: var(--lilac);
+}
+
+.icon{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.card img{
+    width: 100% !important;
+    height: 300px !important;
+    object-fit: contain fill;
+    object-position: top center;
+    border-radius:10px;
+    margin-bottom: 16px;
+    display: block;
+    align-self: stretch;
+
+}
+.card h3{
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.tag{
+    background-color: rgba(107, 168, 132, 0.18);
+    color: var(--green);
+    font-size: 12px;
+    padding: 4px 10px;
+  border-radius: 20px;
+    margin: 0 auto 14px auto;
+}
+
+.card p{
+    color: var(--grey-text);
+    font-size: 14px;
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+
+.full-btn{
+    width: 100%;
+    margin: 0;
+    margin-top: auto;
+}
+
+.bottom-bar{
+    background-color: var(--nav-bg);
+    padding: 18px;
+    text-align: center;
+    color: var(--grey-text);
+    font-size: 13px;
+    border-top: 1px solid #2F2645;
+}
+
+.card img.book-cover {
+    object-fit: contain;
+    background-color: #151221;
+}
+
+.map-box {
+    background-color: var(--card-bg);
+    border: 1px solid #352B4D;
+padding: 16px;
+border-radius: 14px;
+max-width: 900px;
+margin:0 auto;
+}
+
+.map-img {
+    width: 100%;
+    height: auto;
+    border-radius: 14px;
+    display: block;
+}
+
+.page-section {
+    margin-bottom: 64px;
+}
+
+.grid.three-col {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+@media (max-width:900px){
+.grid.three-col {
+    grid-template-columns: repeat(2, 1fr);
+}
+}
+
+@media (max-width:600px){
+.grid.three-col {
+    grid-template-columns: 1fr;
+}
+}
+
+.brand {
+    text-decoration: none;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-links a{
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+/* Small trope / mood pill tags under banner or section headers */
+.trope-tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 14px;
+  margin-bottom: 20px;
+}
+
+.trope-pill {
+  display: inline-block;
+  padding: 5px 12px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  color: #DCE8DF;
+  background-color: rgba(42, 31, 66, 0.85);
+  border: 1px solid #4A6656;
+  border-radius: 999px;
+}
+
+
+
+
+
